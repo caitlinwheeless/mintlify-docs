@@ -11,76 +11,228 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Docs",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Discover & Learn",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "docs/guide/get_started",
+              "docs/guide/glossary",
+              "docs/guide/label_studio_compare"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Install & Setup",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              {
+                "group": "Installation overview",
+                "pages": [
+                  "docs/guide/install_enterprise",
+                  {
+                    "group": "Deploy Label Studio Enterprise on Kubernetes",
+                    "pages": [
+                      "docs/guide/install_enterprise_k8s",
+                      "docs/guide/ingress_config",
+                      "docs/guide/install_prompts",
+                      "docs/guide/install_k8s_airgapped",
+                      "docs/guide/helm_values"
+                    ]
+                  },
+                  "docs/guide/install_enterprise_docker",
+                  "docs/guide/upgrade_enterprise",
+                  "docs/guide/backup_enterprise"
+                ]
+              },
+              "docs/guide/persistent_storage",
+              "docs/guide/email_setup",
+              "docs/guide/saas",
+              "docs/guide/security"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Create & Manage Projects",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "docs/guide/workspaces",
+              "docs/guide/setup_project",
+              "docs/guide/project_states",
+              "docs/guide/setup",
+              {
+                "group": "Manage projects in Label Studio Enterprise",
+                "pages": [
+                  "docs/guide/manage_projects",
+                  "docs/guide/project_settings_lse",
+                  "docs/guide/manage_data"
+                ]
+              },
+              {
+                "group": "Labeling guide",
+                "pages": [
+                  "docs/guide/labeling",
+                  "docs/guide/labeling_bulk",
+                  "docs/guide/hotkeys",
+                  "docs/guide/skip"
+                ]
+              },
+              {
+                "group": "Dashboards",
+                "pages": [
+                  "docs/guide/dashboards",
+                  "docs/guide/dashboard_project",
+                  "docs/guide/dashboard_members"
+                ]
+              },
+              "docs/guide/plugins"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Import & Export",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
+              {
+                "group": "Sync data from external storage",
+                "pages": [
+                  "docs/guide/storage",
+                  "docs/guide/storage_s3",
+                  "docs/guide/storage_gcp",
+                  "docs/guide/storage_azure",
+                  "docs/guide/storage_databricks",
+                  "docs/guide/storage_redis",
+                  "docs/guide/storage_local"
+                ]
+              },
+              {
+                "group": "Get data into Label Studio",
+                "pages": [
+                  "docs/guide/tasks",
+                  "docs/guide/task_format",
+                  "docs/guide/predictions"
+                ]
+              },
+              "docs/guide/export"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Analytics",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "docs/guide/dashboard_overview",
+              "docs/guide/dashboard_annotator",
+              "docs/guide/dashboard_distribution"
+            ]
+          },
+          {
+            "group": "Prompts",
+            "pages": [
+              "docs/guide/prompts_overview",
+              "docs/guide/prompts_create",
+              "docs/guide/prompts_keys",
+              "docs/guide/prompts_draft",
+              "docs/guide/prompts_predictions",
+              "docs/guide/prompts_examples"
+            ]
+          },
+          {
+            "group": "Machine Learning",
+            "pages": [
+              "docs/guide/ml",
+              "docs/guide/ml_create",
+              "docs/guide/active_learning"
+            ]
+          },
+          {
+            "group": "Review & Measure Quality",
+            "pages": [
+              "docs/guide/quality",
+              "docs/guide/ground_truths",
+              "docs/guide/comments_notifications",
+              {
+                "group": "Task agreement",
+                "pages": [
+                  "docs/guide/stats",
+                  "docs/guide/agreement_metrics",
+                  "docs/guide/custom_metric"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Manage Your Organization",
+            "pages": [
+              "docs/guide/organization",
+              "docs/guide/admin_logs",
+              "docs/guide/ask_ai",
+              "docs/guide/command_palette",
+              {
+                "group": "Organization settings",
+                "pages": [
+                  "docs/guide/admin_settings",
+                  "docs/guide/admin_usage",
+                  "docs/guide/access_tokens",
+                  "docs/guide/support_reports",
+                  "docs/guide/model_providers",
+                  "docs/guide/admin_permissions"
+                ]
+              },
+              {
+                "group": "User management overview",
+                "pages": [
+                  "docs/guide/manage_users",
+                  "docs/guide/admin_user",
+                  "docs/guide/admin_manage_lse",
+                  "docs/guide/admin_roles",
+                  "docs/guide/user_account"
+                ]
+              },
+              {
+                "group": "SSO, LDAP & SCIM",
+                "pages": [
+                  "docs/guide/admin_auth",
+                  "docs/guide/auth_ldap",
+                  "docs/guide/auth_setup",
+                  {
+                    "group": "Set up SCIM2 for Label Studio",
+                    "pages": [
+                      "docs/guide/scim_setup",
+                      "docs/guide/scim_workflow"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Integrate & Extend",
+            "pages": [
+              "docs/guide/api",
+              "docs/guide/sdk",
+              {
+                "group": "Set up webhooks in Label Studio",
+                "pages": [
+                  "docs/guide/webhooks",
+                  "docs/guide/webhook_create",
+                  "docs/guide/webhook_reference"
+                ]
+              },
+              "docs/guide/embed",
+              "docs/guide/frontend_reference"
+            ]
+          },
+          {
+            "group": "Onboarding",
+            "pages": [
+              {
+                "group": "Onboarding guides",
+                "pages": [
+                  "docs/guide/onboarding",
+                  "docs/guide/onboarding_annotator",
+                  "docs/guide/onboarding_reviewer"
+                ]
+              }
             ]
           }
         ]
       }
     ],
     "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
+      "anchors": []
     }
   },
   "logo": {
